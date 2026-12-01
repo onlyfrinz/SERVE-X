@@ -1,0 +1,19 @@
+{
+  "name": "serve-x-simulation",
+  "version": "1.0.0",
+  "private": true,
+  "description": "SERVE-X: IT Service Management Simulation System — IT 314 Final Project",
+  "type": "module",
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node --watch server/index.js",
+    "test": "node --test tests/*.test.js",
+    "check": "node --check server/index.js && node --check server/store.js && node --check server/scenarios.js && node --check server/logic.js && node --check public/app.js && node --check server/variants.js && node --check server/rotation.js && node --check server/auth.js && node --check server/setup-instructor.js && node --check server/accounts-auth.js && node --check public/account-ui.js && node --check server/statistics.js && node --check public/instructor-statistics.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}

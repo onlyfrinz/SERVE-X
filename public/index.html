@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#0b1120" />
+  <meta name="description" content="SERVE-X — hands-on IT service management training and scenario simulation." />
+  <title>SERVE-X | Service Desk Simulation</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="styles.css" />
+  <script src="app.js" defer></script>
+  <script src="instructor-statistics.js" defer></script>
+  <script src="account-ui.js" defer></script>
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar" aria-label="Main navigation">
+      <div class="brand"><div class="brand-mark">S<span>✦</span></div><div><strong>SERVE<span class="brand-x">-X</span></strong><small>TRAINING CONSOLE</small></div></div>
+      <div class="workspace-label">WORKSPACE</div>
+      <nav id="nav" class="side-nav" aria-label="Sections"></nav>
+      <div class="sidebar-bottom"><div class="help-panel"><span class="help-spark">✳</span><strong>Practice makes prepared.</strong><small>Train your service desk judgment in a safe environment.</small></div><div class="sidebar-footer"><span class="status-dot"></span> Simulation environment <span class="version">v1.0</span></div></div>
+    </aside>
+    <div class="sidebar-backdrop" id="sidebarBackdrop"></div>
+    <div class="main-column">
+      <header class="topbar"><div class="topbar-left"><button id="menuToggle" class="icon-button mobile-only" aria-label="Open menu">☰</button><span class="breadcrumb">WORKSPACE</span><span class="crumb-divider">/</span><strong id="breadcrumbCurrent">Dashboard</strong></div><div class="topbar-right"><span class="live-indicator"><span class="live-dot"></span> LOCAL SIMULATION</span><button class="user-button" id="switchProfile" title="Change learner profile"><span class="avatar" id="avatar">?</span><span class="user-copy"><strong id="profileName">Learner</strong><small id="profileSection">Student workspace</small></span><span class="chevron">⌄</span></button><button id="signOutButton" type="button" class="btn btn-small btn-ghost" data-action="sign-out" hidden>Sign out</button></div></header>
+      <main id="main" class="main-content" tabindex="-1" aria-live="polite"></main>
+      <footer class="bottom-footer">SERVE-X <span>•</span> IT Service Management Simulation System <span class="footer-right">Educational simulation — not connected to a real service desk</span></footer>
+    </div>
+  </div>
+  <div id="modal-root"></div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
